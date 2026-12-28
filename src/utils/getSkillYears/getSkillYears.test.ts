@@ -50,6 +50,12 @@ describe("getSkillYears", () => {
     expect(getSkillYears("TypeScript", sameMonthExp, now)).toBe(1);
   });
 
+  it("parses Portuguese month names", () => {
+    // Dez 2020 to Jun 2021 = 182 days / 365.25 = 0.498 → ceil = 1
+    const now = new Date(2021, 5, 1).getTime();
+    expect(getSkillYears("Docker", [exp("Dez 2020", ["Docker"])], now)).toBe(1);
+  });
+
   it("handles empty experiences array", () => {
     expect(
       getSkillYears("React", [] as ReturnType<typeof exp>[], JAN_2020),
