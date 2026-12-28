@@ -303,8 +303,8 @@
       {
         "company": "Globo",
         "role": "Smart TV Front-End engineer",
-        "from": "Jan 2021",
-        "to": "Jan 2022",
+        "from": "May 2021",
+        "to": "Feb 2022",
         "achievements": [
           "Developed user interfaces and core features for Globoplay, a high-traffic streaming application serving millions of active users.",
           "Built reusable and performant React components utilizing Canvas Web APIs, ensuring compatibility across Samsung, LG, and Sony TV platforms.",
@@ -328,10 +328,40 @@
         ]
       },
       {
+        "company": "Banco Bari",
+        "role": "Front-End developer",
+        "from": "Dec 2020",
+        "to": "May 2021",
+        "achievements": [
+          "Built the website of a digital bank specialized in home equity loans with Next.js, React, TypeScript, and Styled Components, using GraphQL (Apollo Client) and Redux for data and state.",
+          "Built features for the mobile app with React Native, React Navigation, Firebase, and Formik, through the public launch of the bank's digital account in March 2021 (30,000+ customers).",
+          "Wrote tests with Jest and React Testing Library, and documented UI components in Storybook.",
+          "Deployed through CI/CD pipelines on AWS with Docker."
+        ],
+        "stack": [
+          "TypeScript",
+          "React",
+          "React Native",
+          "Next.js",
+          "Styled Components",
+          "GraphQL",
+          "Apollo Client",
+          "Redux",
+          "Firebase",
+          "Formik",
+          "Jest",
+          "React Testing Library",
+          "Storybook",
+          "AWS",
+          "Docker",
+          "CI/CD"
+        ]
+      },
+      {
         "company": "Freelancer",
         "role": "Fullstack developer",
         "from": "Jan 2017",
-        "to": "Jan 2021",
+        "to": "Dec 2020",
         "achievements": [
           "Developed a wide variety of web applications end-to-end, managing projects from initial UI layout to final cloud deployment and maintenance.",
           "Built and integrated REST and GraphQL APIs using Node.js, Express, and PHP, connecting them with SQL and MongoDB databases.",

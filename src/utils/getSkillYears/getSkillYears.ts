@@ -3,16 +3,23 @@ import { Messages } from "@/@types/i18n";
 const MONTHS = {
   Jan: 0,
   Feb: 1,
+  Fev: 1,
   Mar: 2,
   Apr: 3,
+  Abr: 3,
   May: 4,
+  Mai: 4,
   Jun: 5,
   Jul: 6,
   Aug: 7,
+  Ago: 7,
   Sep: 8,
+  Set: 8,
   Oct: 9,
+  Out: 9,
   Nov: 10,
   Dec: 11,
+  Dez: 11,
 } as const;
 
 const parseMonthYear = (dateStr: string) => {
