@@ -43,17 +43,6 @@ const Footer: FC<Props> = ({ footer }) => (
     >
       linkedin.com/{contacts.linkedin}
     </Link>
-
-    <Link
-      className={styles.link}
-      href="https://docs.google.com/document/d/1DOoo0oMmXy4Fwi2jtwc0GDCC3HIV8xevmEEq1PtNWc4/export?format=pdf"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={footer.resumeAriaLabel}
-    >
-      <strong className={styles.linkStrong}>{footer.resumeDownload}</strong>{" "}
-      {footer.resumeSuffix}
-    </Link>
   </footer>
 );
 

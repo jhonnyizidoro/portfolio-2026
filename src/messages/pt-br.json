@@ -37,7 +37,7 @@
     "aiPill": "Orquestrador de IA"
   },
   "aboutMe": {
-    "text": "Engenheiro Sênior Full-Stack / Front-End com mais de 9 anos de experiência, especializado no ecossistema React (incluindo Next.js e Remix), arquiteturas escaláveis com Node.js/JavaScript/TypeScript e aplicações de alta performance. Histórico comprovado de arquitetar plataformas web robustas do zero, modernizar codebases complexos e otimizar a performance do frontend para garantir experiências de usuário fluidas e de baixa latência em escala. Hábil em liderar decisões técnicas, aproveitar fluxos de trabalho assistidos por IA e entregar resultados em times distribuídos e internacionais."
+    "text": "Engenheiro Sênior Full-Stack / Front-End com mais de 9 anos de experiência, especializado no ecossistema React (incluindo Next.js e Remix), arquiteturas escaláveis com Node.js/JavaScript/TypeScript e aplicações de alta performance. Histórico comprovado de liderar o desenvolvimento de plataformas web robustas, modernizar codebases complexos e otimizar a performance do frontend para garantir experiências de usuário fluidas e de baixa latência em escala. Hábil em liderar decisões técnicas, aproveitar fluxos de trabalho assistidos por IA e entregar resultados em times distribuídos e internacionais."
   },
   "languageSwitch": {
     "navAriaLabel": "Idioma",
@@ -65,10 +65,7 @@
     "title": "Entre em contato",
     "phoneAriaLabel": "Me ligue",
     "emailAriaLabel": "Me envie um e-mail",
-    "linkedinAriaLabel": "Visite meu perfil no LinkedIn",
-    "resumeAriaLabel": "Baixar meu currículo",
-    "resumeDownload": "Baixar",
-    "resumeSuffix": "meu currículo"
+    "linkedinAriaLabel": "Visite meu perfil no LinkedIn"
   },
   "projects": {
     "builtTitleBefore": "Alguns",
@@ -82,7 +79,7 @@
     "seeMore": "Ver mais",
     "foxText": "Aplicativo de streaming para Smart TV com notícias locais 24/7 das emissoras FOX nos EUA para Smart Tvs Tizen, WebOS, Comcast e Vizio.",
     "globoplayText": "Maior plataforma de streaming do Brasil, entregando TV ao vivo, séries, filmes e conteúdo esportivo a milhões de assinantes em todo o país.",
-    "worldpulseText": "Rede de impacto social que conecta mulheres e aliados em 233+ países para compartilhar histórias e colaborar em mudanças sociais.",
+    "worldpulseText": "Rede de impacto social que conecta mulheres e aliados em 195 países para compartilhar histórias e colaborar em mudanças sociais.",
     "radargestaoText": "Plataforma de gestão jurídica com consultoria, recrutamento e cursos de desenvolvimento profissional para escritórios de advocacia.",
     "sevenplaceText": "Concessionária premium de veículos seminovos em Curitiba, com carros de luxo, atendimento personalizado e opções de financiamento.",
     "shiftcarText": "Concessionária de carros de luxo e superesportivos em Curitiba, com marcas como Porsche, Lamborghini e McLaren, com entrega em todo o Brasil.",
@@ -109,7 +106,7 @@
   "achievements": {
     "title": "Conquistas",
     "heading": "Resultados reais em sistemas reais — dois destaques que mostram o que priorizo: throughput e eficiência.",
-    "leftText": "Na Vizabli, escalei o processamento de mensagens de 10 para 200 itens por segundo combinando ajuste de concorrência de filas, paralelização de operações assíncronas, atualização do MongoDB e eliminação de gargalos identificados por profiling.",
+    "leftText": "Na Vizabli, ajudei a escalar o throughput em 10x, de 10 para 100+ requisições por segundo, paralelizando consultas, eliminando as redundantes, ajustando a concorrência de filas e atualizando o MongoDB.",
     "rightText": "Na Fox Corporation, a reescrita do app de Smart TV reduziu o uso de memória pela metade — de 240 MB para 120 MB — identificando e corrigindo memory leaks, eliminando overhead de renderização e otimizando ciclos de vida dos componentes para hardware de baixo custo.",
     "rightFooter": "* Uso de memória antes vs depois da reescrita completa do app"
   },
@@ -117,7 +114,7 @@
     "title": "Educação",
     "degreeLabel": "Bacharelado",
     "degreeField": "Ciência da Computação",
-    "degreePeriod": "2016 - 2022",
+    "degreePeriod": "2018 - 2021",
     "degreeInstitution": "UFPR - Universidade Federal do Paraná",
     "languagesLabel": "Idiomas que falo",
     "portuguese": "Português",
@@ -198,11 +195,11 @@
         "company": "Vizabli",
         "role": "Engenheiro Full-Stack",
         "from": "Jan 2026",
-        "to": "Jun 2026",
+        "to": "Atual",
         "achievements": [
-          "Atualizei microsserviços legados, migrando dependências principais do Node.js 12 para 24 e do MongoDB versão 4 para 8.",
-          "Refatorei um codebase com 10 anos para rodar em ambientes Docker modernos, corrigindo falhas de segurança e reduzindo vulnerabilidades abertas de centenas para zero.",
-          "Otimizei a arquitetura de backend e configurações de índices do banco de dados, escalando o throughput de 10 para mais de 100+ requisições por segundo (RPS).",
+          "Ajudei a atualizar microsserviços legados, migrando dependências principais do Node.js 12 para 24 e do MongoDB versão 4 para 8.",
+          "Ajudei a refatorar um codebase com 10 anos para rodar em ambientes Docker modernos, corrigindo falhas de segurança e reduzindo vulnerabilidades abertas de centenas para zero.",
+          "Ajudei a escalar o throughput em 10x, de 10 para 100+ requisições por segundo (RPS), paralelizando consultas e eliminando as redundantes.",
           "Migrei controle de versão e pacotes do AWS CodeArtifact para o GitHub, configurando pipelines de CI/CD automatizados com GitHub Actions."
         ],
         "stack": [
@@ -271,7 +268,7 @@
         "from": "Jan 2022",
         "to": "Jun 2025",
         "achievements": [
-          "Construí e arquitetei a plataforma web do zero com Next.js, Node.js e GraphQL, gerenciando toda a infraestrutura na AWS (EC2, RDS, S3).",
+          "Liderei o desenvolvimento da plataforma web com Next.js, Node.js e GraphQL, gerenciando toda a infraestrutura na AWS (EC2, RDS, S3).",
           "Liderei decisões técnicas, planejamento de sprints, delegação de tarefas e revisões de código em um time distribuído.",
           "Gerenciei todo o ciclo de vida do desenvolvimento de software, desde o escopo de novas features até o deploy de hotfixes diários e releases maiores.",
           "Projetei uma camada de API type-safe com GraphQL e tRPC, permitindo que o frontend evoluísse independentemente dos serviços de backend sem fricção de integração."

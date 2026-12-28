@@ -1,5 +1,3 @@
-"use client";
-
 import { type FC } from "react";
 
 import { getSkillYears } from "@/utils/getSkillYears";

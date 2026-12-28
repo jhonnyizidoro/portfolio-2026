@@ -39,7 +39,7 @@ const Achievements: FC<Props> = async ({ achievements }) => (
         <div>
           <BarChart
             first={{ label: "10 req/s", color: "gray" }}
-            second={{ label: "200 req/s", color: "green" }}
+            second={{ label: "100+ req/s", color: "green" }}
           />
 
           <p className={styles.leftTet}>{achievements.leftText}</p>

@@ -37,7 +37,7 @@
     "aiPill": "AI Orchestrator"
   },
   "aboutMe": {
-    "text": "Senior Full-Stack / Front-End Engineer with 9+ years of experience specializing in the React ecosystem (including Next.js and Remix), scalable Node.js/Javascript/TypeScript architectures, and high performance applications. Proven track record of architecting robust web platforms from scratch, modernizing complex codebases, and optimizing frontend performance to ensure seamless, low latency user experiences at scale. Adept at driving technical decisions, leveraging AI-assisted workflows, and delivering impact within distributed, international remote teams."
+    "text": "Senior Full-Stack / Front-End Engineer with 9+ years of experience specializing in the React ecosystem (including Next.js and Remix), scalable Node.js/Javascript/TypeScript architectures, and high performance applications. Proven track record of leading development of robust web platforms, modernizing complex codebases, and optimizing frontend performance to ensure seamless, low latency user experiences at scale. Adept at driving technical decisions, leveraging AI-assisted workflows, and delivering impact within distributed, international remote teams."
   },
   "languageSwitch": {
     "navAriaLabel": "Language",
@@ -65,10 +65,7 @@
     "title": "Get in touch",
     "phoneAriaLabel": "Call me",
     "emailAriaLabel": "Send me an email",
-    "linkedinAriaLabel": "Visit my LinkedIn profile",
-    "resumeAriaLabel": "Download my resume",
-    "resumeDownload": "Download",
-    "resumeSuffix": "my resume"
+    "linkedinAriaLabel": "Visit my LinkedIn profile"
   },
   "projects": {
     "builtTitleBefore": "Some",
@@ -82,7 +79,7 @@
     "seeMore": "See more",
     "foxText": "Smart TV streaming app delivering 24/7 local news from FOX stations across major U.S. cities, built for Tizen, WebOS, Comcast, and Vizio platforms.",
     "globoplayText": "Brazil's largest streaming platform by Globo, delivering live TV, on-demand series, films, and sports content to millions of subscribers nationwide.",
-    "worldpulseText": "Global social impact network connecting women and allies across 233+ countries to share stories, build community, and collaborate on social change.",
+    "worldpulseText": "Global social impact network connecting women and allies across 195 countries to share stories, build community, and collaborate on social change.",
     "radargestaoText": "Brazilian legal management platform providing consulting, recruitment, and professional development courses tailored for law firms and legal departments.",
     "sevenplaceText": "Premium used vehicle dealership in Curitiba, Brazil, offering a curated selection of luxury and high-end cars with personalized service and financing.",
     "shiftcarText": "Luxury and super sports car dealership in Curitiba, Brazil, featuring brands like Porsche, Lamborghini, and McLaren with nationwide delivery available.",
@@ -109,7 +106,7 @@
   "achievements": {
     "title": "Achievements",
     "heading": "Real results from real systems — two highlights that show what I focus on: throughput and efficiency.",
-    "leftText": "At Vizabli, I scaled message processing from 10 to 200 items per second by combining queue concurrency tuning, parallelizing async operations, upgrading MongoDB, and eliminating database bottlenecks identified through profiling.",
+    "leftText": "At Vizabli, I helped scale throughput 10x, from 10 to 100+ requests per second, by parallelizing queries, cutting redundant ones, tuning queue concurrency, and upgrading MongoDB.",
     "rightText": "At Fox Corporation, the Smart TV app rewrite cut memory usage in half — from 240 MB down to 120 MB — by identifying and fixing memory leaks, eliminating render overhead, reducing unnecessary state, and optimizing component lifecycles for low-end hardware.",
     "rightFooter": "* Memory usage before vs after the full app rewrite"
   },
@@ -117,7 +114,7 @@
     "title": "Education",
     "degreeLabel": "Bachelor degree",
     "degreeField": "Computer Science",
-    "degreePeriod": "2016 - 2022",
+    "degreePeriod": "2018 - 2021",
     "degreeInstitution": "UFPR - Universidade Federal do Paraná",
     "languagesLabel": "Languages I speak",
     "portuguese": "Portuguese",
@@ -198,11 +195,11 @@
         "company": "Vizabli",
         "role": "Full-Stack engineer",
         "from": "Jan 2026",
-        "to": "Jun 2026",
+        "to": "Present",
         "achievements": [
-          "Upgraded legacy microservices, moving core dependencies from Node.js 12 to 24 and MongoDB from version 4 to 8",
-          "Refactored a 10-year-old codebase to run on modern Docker environments, fixing security flaws to bring open vulnerabilities from hundreds down to zero.",
-          "Optimized backend architecture and database index configurations, scaling application throughput from 10 to over 100+ requests per second (RPS).",
+          "Helped upgrade legacy microservices, moving core dependencies from Node.js 12 to 24 and MongoDB from version 4 to 8",
+          "Helped refactor a 10-year-old codebase to run on modern Docker environments, fixing security flaws to bring open vulnerabilities from hundreds down to zero.",
+          "Helped scale throughput 10x, from 10 to 100+ requests per second (RPS), by parallelizing queries and cutting redundant ones.",
           "Migrated version control and packages from AWS CodeArtifact to GitHub, setting up automated CI/CD pipelines with GitHub Actions"
         ],
         "stack": [
@@ -271,7 +268,7 @@
         "from": "Jan 2022",
         "to": "Jun 2025",
         "achievements": [
-          "Built and architected the web platform from scratch using Next.js, Node.js, and GraphQL, handling the full infrastructure setup on AWS (EC2, RDS, S3).",
+          "Led development of the web platform using Next.js, Node.js, and GraphQL, handling the full infrastructure setup on AWS (EC2, RDS, S3).",
           "Led technical decisions, sprint planning, task delegation, and code reviews within a distributed development team.",
           "Managed the entire software development lifecycle, from scoping new features to deploying daily hotfixes and major releases.",
           "Designed a type-safe API layer with GraphQL and tRPC, enabling the frontend to evolve independently from backend services without integration friction."
