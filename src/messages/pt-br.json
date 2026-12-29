@@ -358,12 +358,13 @@
         ]
       },
       {
-        "company": "Freelancer",
+        "company": "Ecompleto",
         "role": "Desenvolvedor Fullstack",
-        "from": "Jan 2017",
+        "from": "Jan 2018",
         "to": "Dez 2020",
         "achievements": [
           "Desenvolvi uma ampla variedade de aplicações web ponta a ponta, gerenciando projetos do layout inicial ao deploy em nuvem e manutenção.",
+          "Construí uma plataforma multi-tenant que rodou 150+ sites de clientes ao mesmo tempo.",
           "Construí e integrei APIs REST e GraphQL com Node.js, Express e PHP, conectando-as a bancos de dados SQL e MongoDB.",
           "Gerenciei comunicação direta com clientes para levantar requisitos, equilibrar dívida técnica e oferecer suporte técnico de longo prazo.",
           "Implementei funcionalidades PWA com Service Workers e cache offline, além de otimizações de SEO técnico que melhoraram o tráfego orgânico e os scores no Lighthouse."

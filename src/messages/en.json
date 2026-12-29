@@ -358,12 +358,13 @@
         ]
       },
       {
-        "company": "Freelancer",
+        "company": "Ecompleto",
         "role": "Fullstack developer",
-        "from": "Jan 2017",
+        "from": "Jan 2018",
         "to": "Dec 2020",
         "achievements": [
           "Developed a wide variety of web applications end-to-end, managing projects from initial UI layout to final cloud deployment and maintenance.",
+          "Built a multi-tenant platform that ran 150+ client websites at once.",
           "Built and integrated REST and GraphQL APIs using Node.js, Express, and PHP, connecting them with SQL and MongoDB databases.",
           "Managed direct communication with clients to gather system requirements, balance technical debt, and provide long-term technical support.",
           "Implemented PWA features including Service Workers and offline caching, alongside technical SEO optimizations that improved organic traffic and Lighthouse scores for client projects."
