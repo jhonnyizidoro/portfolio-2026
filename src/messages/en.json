@@ -193,7 +193,7 @@
     "experiences": [
       {
         "company": "Vizabli",
-        "role": "Full-Stack engineer",
+        "role": "Senior Full-Stack engineer",
         "from": "Jan 2026",
         "to": "Present",
         "achievements": [
@@ -225,15 +225,18 @@
           "GitHub Actions",
           "CI/CD",
           "Docker",
+          "Nginx",
           "LLMs",
           "Vitest",
           "Jest",
-          "React Testing Library"
+          "React Testing Library",
+          "TDD",
+          "Kanban"
         ]
       },
       {
         "company": "Fox Corporation",
-        "role": "Smart TV Front-End engineer",
+        "role": "Senior Smart TV Front-End engineer",
         "from": "Jun 2025",
         "to": "Dec 2025",
         "achievements": [
@@ -264,7 +267,7 @@
       },
       {
         "company": "World Pulse",
-        "role": "Full-Stack engineer",
+        "role": "Senior Full-Stack engineer",
         "from": "Jan 2022",
         "to": "Jun 2025",
         "achievements": [
@@ -297,7 +300,9 @@
           "CSS Modules",
           "Styled Components",
           "E2E Testing",
-          "Jest"
+          "Jest",
+          "TDD",
+          "Kanban"
         ]
       },
       {
@@ -382,6 +387,8 @@
           "Next.js",
           "GraphQL",
           "SQL",
+          "MySQL",
+          "MariaDB",
           "MongoDB",
           "SASS",
           "Webpack",
